@@ -18,7 +18,7 @@ if (url.protocol !== "https:" || url.href !== url.origin + "/") {
   );
 }
 const home = url.href;
-const image = home + "images/social.jpg";
+const image = home + "images/social-v2.jpg";
 const escape = (value) =>
   value
     .replaceAll("&", "&amp;")

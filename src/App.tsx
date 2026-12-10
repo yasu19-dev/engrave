@@ -21,7 +21,7 @@ const services = [
   {
     title: "Helmet Customization",
     copy: "Personalized artwork designed around your helmet and identity.",
-    image: "/images/original-work/helmet.png",
+    image: "/images/original-work/helmet.jpeg",
     Icon: Layers,
   },
   {
@@ -33,7 +33,7 @@ const services = [
   {
     title: "Custom Designs",
     copy: "Bring your own concept, illustration or inspiration to life.",
-    image: "/images/mirror-metal/mirrorDragon.png",
+    image: "/images/original-work/costum.jpeg",
     Icon: PenTool,
   },
 ];
