@@ -14,6 +14,7 @@ import {
   MessagesSquare,
 } from "lucide-react";
 import { motion, useReducedMotion } from "framer-motion";
+import Pricing from "./Pricing";
 const wa =
   "https://wa.me/212752820602?text=Hello%20ENGRAVE%21%20I%27m%20interested%20in%20customizing%20my%20helmet%20or%20visor.";
 const imageFor = (i: number) => "/images/style-" + i + ".webp";
@@ -461,6 +462,7 @@ export default function App() {
         <Hero />
         <Services />
         <Portfolio whatsapp={wa} title={<Title>ART THAT RIDES WITH YOU</Title>} />
+        <Pricing />
         <Process />
         <FAQ />
       </main>

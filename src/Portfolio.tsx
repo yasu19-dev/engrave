@@ -2,7 +2,7 @@ import { useRef, useState, type ReactNode } from "react";
 import { ChevronLeft, ChevronRight, Expand, X } from "lucide-react";
 import "./portfolio.css";
 
-const filters = ["ALL WORK", "VISOR ENGRAVING", "VISOR ART", "AUTOMOTIVE ART", "MIRROR", "METAL"] as const;
+const filters = ["ALL WORK", "VISOR ENGRAVING", "VISOR ART", "AUTOMOTIVE ART","CAR EMBLEMS", "MIRROR", "METAL"] as const;
 type Category = typeof filters[number];
 type Project = {
   name: string;
@@ -22,10 +22,43 @@ const originals: Project[] = [
     pictures: [photo("crimson-bloom", "Floral lines engraved into a red automotive tail light")] },
   { name: "SCARLET VENOM", category: "VISOR ART", description: "A dark spider surrounded by crimson spider lilies, combining gothic imagery, botanical details and dramatic red accents.",
     pictures: [photo("scarlet-venom", "Black spider and crimson spider lilies on a transparent visor")] },
+  {
+  name: "FLORAL ARTWORK",
+  category: "CAR EMBLEMS",
+  description: "Fine silver floral engravings frame the lower half of this black-and-white BMW roundel. The curves of the petals and leaves contrast with the sharp geometry of its quartered center.",
+  pictures: [
+    {
+      src: "/images/car-emblems/bmw.jpeg",
+      alt: "Front view of the custom car emblem",
+    },
+  ],
+},
+{
+  name: "SWIRL MOTIF",
+  category: "CAR EMBLEMS",
+  description: "Engraved scrollwork curls across the Honda H and follows the curve of its outer frame. Polished edges catch the light against the darker grooves.",
+  pictures: [
+    {
+      src: "/images/car-emblems/emblem.jpeg",
+      alt: "Close-up of a silver Honda grille badge with curved engravings on the H and outer frame",
+    },
+  ],
+},
 ];
 
 // Add one entry per finished piece. The first picture is the card cover.
 const mirrorMetalProjects: Project[] = [
+  {
+  name: "CYBERSIGILISM",
+  category: "MIRROR",
+  description: "A thorn-like sigil climbs the inner edge of this car mirror, its curved lines breaking into sharp points. A smaller engraving echoes the pattern along the lower corner, framing the reflection with a touch of gothic linework.",
+  pictures: [
+    {
+      src: "/images/mirror-metal/retroviseur.jpeg",
+      alt: "Car side mirror with thorn-like engravings along the left edge and lower-right corner, reflecting a tree-lined road",
+    },
+  ],
+},
   {
     name: "DRAGON BLOOM",
     category: "MIRROR",
@@ -35,6 +68,17 @@ const mirrorMetalProjects: Project[] = [
       { src: "/images/mirror-metal/Dragon1.png", alt: "Dragon Bloom - Close-up of the intricate hand engraving" },
     ],
   },
+  {
+  name: "SCROLL WORK",
+  category: "METAL",
+  description: "Flame-like scrolls wrap around the polished metal. Finely stippled engraving gives each curve a soft texture against the mirror finish.",
+  pictures: [
+    {
+      src: "/images/mirror-metal/metal.jpeg",
+      alt: "Close-up of flame-like scrollwork engraved around a polished metal cylinder",
+    },
+  ],
+},
   
    {
   name: "SAKURA BLADE",
@@ -47,6 +91,9 @@ const mirrorMetalProjects: Project[] = [
     },
   ],
 },
+
+
+
 ];
 
 export default function Portfolio({ whatsapp, title }: { whatsapp: string; title: ReactNode }) {
